@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+demo/part*.mp4
+demo/scene*.mp3
+demo/scene*.png
+demo/concat.txt
